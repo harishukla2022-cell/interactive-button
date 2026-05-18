@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 4 – Interactive Button | Cognifyz</title>
+  <meta name="description" content="Level 2 Intermediate – Interactive button changes background color using JavaScript." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="page-body">
+  <div class="badge">Cognifyz · Level 2: Intermediate</div>
+  <main class="container">
+    <div class="card">
+      <div class="task-label">Task 4</div>
+      <h1>Interactive Button</h1>
+      <p class="subtitle">Click the button to cycle through stunning background colors!</p>
+      <div class="color-display" id="color-display">
+        <span id="color-hex">#0a0a1a</span>
+        <span id="color-name">Dark Space</span>
+      </div>
+      <button id="change-bg-btn" class="magic-btn" onclick="changeBg()">
+        <span>✨ Change Background</span>
+      </button>
+      <div class="palette" id="palette"></div>
+      <p class="click-count">Clicks: <strong id="click-count">0</strong></p>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
